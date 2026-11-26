@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Garticphone · Privalo21",
+  "version": "2.3.0",
+  "description": "extension para streamers 😛😛😛.",
+  "permissions": ["storage"],
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["*://garticphone.com/*", "*://*.garticphone.com/*"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://garticphone.com/*", "*://*.garticphone.com/*"],
+      "css": ["theme.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
